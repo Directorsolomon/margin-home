@@ -11,7 +11,7 @@ The home of [Margin](https://directorsolomon.github.io/margin-home/), a screenwr
 Price, checkout link and whether downloads are live are set in one place, at the top of [`assets/site.js`](assets/site.js):
 
 - `price`: the price as buyers see it, for example `US$49`.
-- `checkoutUrl`: Margin's Lemon Squeezy checkout link.
+- `checkoutUrl`: Margin's Polar checkout link.
 - `downloadsReady`: `true` once the first release is published.
 
 The privacy policy, terms and refund policy name Directorsolomon Films as the seller and Nigerian law as the governing law. Review them whenever pricing, refunds or data handling change.

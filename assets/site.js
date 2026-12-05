@@ -1,10 +1,10 @@
 // Everything that changes when Margin goes on sale lives in MARGIN.
 const MARGIN = {
-  // The price as buyers see it, e.g. 'US$49'. Empty until the Lemon Squeezy product exists.
-  price: '₦30,000',
-  // The Lemon Squeezy checkout link for Margin. Empty until the store is approved, since until
-  // then the checkout takes test cards.
-  checkoutUrl: '',
+  // The price as buyers see it, e.g. 'US$49'. Empty until the Polar product exists.
+  price: 'US$20',
+  // The Polar checkout link for Margin. Empty until Polar has approved the account and the
+  // product is live (a sandbox link takes test cards only).
+  checkoutUrl: 'https://buy.polar.sh/polar_cl_2lGnAeqAgMpMeXB3hlDZPxJjYPyBB50c36yOi3wy0CY',
   // True once the first release is published on GitHub.
   downloadsReady: true,
 };
